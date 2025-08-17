@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    user-select: none;
+    flex-direction: column;
+  }
+  
+  #game-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-gap: 10px;
+  }
+  
+  button {
+    background: rgba(255, 255, 255, 0.25);
+    border: none;
+    border-radius: 12px;
+    font-size: 36px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+  
+  button:hover {
+    background: rgba(255, 255, 255, 0.45);
+  }
+  
+  #reset-btn {
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #ff6f91;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 111, 145, 0.6);
+    transition: background 0.3s ease;
+  }
+  
+  #reset-btn:hover {
+    background: #ff527a;
+  }
+  
